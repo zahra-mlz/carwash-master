@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  font-family: "Vazirmatn", sans-serif;
+}
+.edit {
+  width: 147px;
+}
+.time-slot {
+  transition: all 0.3s;
+}
+.time-slot.selected {
+  background-color: #3b82f6;
+  color: white;
+}
+.carwash-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.rating-stars {
+  direction: ltr;
+}
+.map-container {
+  height: 300px;
+  border-radius: 0.5rem;
+}
+.location-marker {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: red;
+  font-size: 2rem;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.pulse-animation {
+  animation: pulse 2s infinite;
+}
+.verification-code-container {
+  display: flex;
+  justify-content: center;
+  direction: ltr;
+}
+.verification-code-input {
+  width: 3rem;
+  height: 3.5rem;
+  margin: 0 0.25rem;
+  font-size: 1.5rem;
+  text-align: center;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.5rem;
+}
+.verification-code-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+.car-plate-container {
+  display: flex;
+  gap: 0.5rem;
+}
+.car-plate-section {
+  flex: 1;
+}
+.car-plate-section:nth-child(1) {
+  max-width: 4rem;
+}
+.car-plate-section:nth-child(2) {
+  max-width: 6rem;
+}
+.car-plate-section:nth-child(3) {
+  max-width: 5rem;
+}
